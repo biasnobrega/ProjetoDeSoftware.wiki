@@ -9,12 +9,12 @@
 
 | Integrante | RA |
 |---|---|
-| [Beatriz Silva Nóbrega] | [10435789] |
-| [Eduardo Kenji Hernandes Ikematu] | [10439924] |
+| Beatriz Silva Nóbrega | 10435789 |
+| Eduardo Kenji Hernandes Ikematu | 10439924 |
 
 ## 1. Acesso ao protótipo
 
-**Link do protótipo:** [https://www.figma.com/make/hnIdoltg60P1GVM5dfVtzD/Criar-tela-de-conta?fullscreen=1&t=2xNQxom6Gp6rrGO2-1&code-node-id=0-6]
+**Link do protótipo:** https://www.figma.com/make/hnIdoltg60P1GVM5dfVtzD/Criar-tela-de-conta?fullscreen=1&t=2xNQxom6Gp6rrGO2-1&code-node-id=0-6
 
 ## 2. Cenário de caso de uso
 
