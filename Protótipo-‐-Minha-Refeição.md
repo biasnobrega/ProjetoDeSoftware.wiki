@@ -26,7 +26,7 @@ O assinante informa seu número de celular e confirma o código recebido por SMS
 
 Após conferir a composição do pedido, o assinante informa o endereço de entrega e os dados do cartão de crédito. Com a autorização do pagamento, o sistema ativa a assinatura, aprova o pedido, gera um protocolo e apresenta a confirmação da contratação.
 
-## 3. Fluxo principal — Caminho feliz
+## 3. Fluxo principal - Caminho feliz
 
 Para demonstrar o caminho feliz, foi utilizado o **Plano Equilíbrio**, que permite a seleção de 20 refeições.
 
