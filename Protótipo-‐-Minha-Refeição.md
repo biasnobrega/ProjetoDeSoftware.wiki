@@ -1,4 +1,4 @@
-# Protótipo — Minha Refeição
+# Protótipo - Minha Refeição
 
 ## Identificação do grupo
 
