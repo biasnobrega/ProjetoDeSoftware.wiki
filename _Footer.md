@@ -1,4 +1,4 @@
-### Fluxo principal — Caminho feliz
+Fluxo principal — Caminho feliz
 
 1. Tela inicial → clicar em “Começar”
 2. Selecionar “Criar uma conta”
