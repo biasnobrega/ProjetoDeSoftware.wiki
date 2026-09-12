@@ -83,16 +83,35 @@ Abaixo está a sequência das principais telas desenvolvidas para representar o 
 **Sugestão de imagens:**
 
 1. Tela inicial e criação da conta;
-2. Confirmação por SMS;
-3. Escolha e confirmação do plano;
-4. Preferências alimentares;
-5. Pratos, acompanhamentos e sobremesas;
-6. Resumo do pedido;
-7. Endereço de entrega;
-8. Pagamento;
-9. Assinatura confirmada.
+<img width="526" height="886" alt="image" src="https://github.com/user-attachments/assets/2ddfa464-01f1-4c1d-8370-1e45fdcbdf16" />
 
-![Sequência de telas do protótipo](INSERIR-AQUI-O-LINK-DA-IMAGEM)
+2. Confirmação por SMS;
+<img width="525" height="889" alt="image" src="https://github.com/user-attachments/assets/2f1947e0-b2e5-4dd8-a8d5-5419dd87c758" />
+
+3. Escolha e confirmação do plano;
+<img width="525" height="891" alt="image" src="https://github.com/user-attachments/assets/4d244110-2bfd-4a78-b7d5-deffc03b6d22" />
+
+4. Preferências alimentares;
+<img width="503" height="892" alt="image" src="https://github.com/user-attachments/assets/5df8208d-6870-4227-8897-6ff270123f74" />
+
+5. Pratos, acompanhamentos e sobremesas;
+<img width="549" height="893" alt="image" src="https://github.com/user-attachments/assets/2ea966bd-9e01-47ed-aa9f-27effe1ba6cb" />
+<img width="515" height="889" alt="image" src="https://github.com/user-attachments/assets/5ba22dae-187a-45a9-9e4e-27b6121b59bf" />
+<img width="478" height="888" alt="image" src="https://github.com/user-attachments/assets/97ed9ac4-5745-4017-a952-68547c2ff92e" />
+
+6. Resumo do pedido;
+<img width="477" height="900" alt="image" src="https://github.com/user-attachments/assets/adcb5067-6c7b-464a-99d4-d30e5962a953" />
+
+7. Endereço de entrega;
+<img width="484" height="882" alt="image" src="https://github.com/user-attachments/assets/f9164d33-58f8-43f3-89f8-b1cd2f92283b" />
+
+8. Pagamento;
+<img width="452" height="889" alt="image" src="https://github.com/user-attachments/assets/b6a3b9ae-7a58-4875-a473-1487906b29fa" />
+
+9. Assinatura confirmada.
+<img width="446" height="882" alt="image" src="https://github.com/user-attachments/assets/fa298c8b-1adb-41fa-bd20-d5ff52c8b8b6" />
+
+
 
 ## 6. Vídeo explicativo
 
