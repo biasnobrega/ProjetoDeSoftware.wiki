@@ -117,5 +117,5 @@ Abaixo está a sequência das principais telas desenvolvidas para representar o 
 
 O vídeo apresenta a navegação completa pelo caminho feliz do protótipo. Cada integrante explica as telas e funcionalidades relacionadas à parte pela qual ficou responsável.
 
-**Link do vídeo:** [INSERIR AQUI O LINK DO VÍDEO]
+**Link do vídeo:** https://youtu.be/cakEoc--b2U
 
