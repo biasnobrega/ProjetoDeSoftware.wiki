@@ -66,7 +66,7 @@ O diagrama apresenta as classes identificadas, seus atributos e seus relacioname
 As associações possuem nomes, sentidos de leitura e multiplicidades nas duas extremidades.
 
 
-<img width="1600" height="1447" alt="image" src="https://github.com/user-attachments/assets/2a385d52-68e8-4d48-bc24-a3a2a8b25cd9" />
+<img width="1470" height="1330" alt="image" src="https://github.com/user-attachments/assets/452bfe52-a604-440b-b660-83b5409832e4" />
 
 
 ## 5. Principais associações
