@@ -70,7 +70,7 @@ O diagrama apresenta as classes identificadas, seus atributos e seus relacioname
 As associações direcionais utilizam pontas de seta abertas e sem preenchimento. As relações também possuem nomes, sentidos de leitura e multiplicidades nas duas extremidades.
 
 
-<img width="1600" height="1423" alt="image" src="https://github.com/user-attachments/assets/d0238573-cc0e-42ee-824c-1f98d0744943" />
+<img width="1600" height="1423" alt="image" src="https://github.com/user-attachments/assets/9611ee7d-a2af-4830-b3c4-cd6f568f03e8" />
 
 
 ## 5. Principais associações
