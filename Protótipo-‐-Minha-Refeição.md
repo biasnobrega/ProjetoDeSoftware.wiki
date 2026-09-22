@@ -110,11 +110,35 @@ Abaixo está a sequência das principais telas desenvolvidas para representar o 
 9. Assinatura confirmada.
 <img width="446" height="882" alt="image" src="https://github.com/user-attachments/assets/fa298c8b-1adb-41fa-bd20-d5ff52c8b8b6" />
 
-
-
 ## 6. Vídeo explicativo
 
 O vídeo apresenta a navegação completa pelo caminho feliz do protótipo. Cada integrante explica as telas e funcionalidades relacionadas à parte pela qual ficou responsável.
 
 **Link do vídeo:** https://youtu.be/cakEoc--b2U
 
+## 7. Lista de classes candidatas identificadas
+
+A partir da leitura do cenário de caso de uso “Assinar Plano de Refeições” e das informações apresentadas no protótipo, foram identificados os seguintes conceitos como candidatos a classes do sistema:
+
+| Classe candidata | O que representa no cenário |
+|---|---|
+| **Assinante** | Pessoa que contrata o plano e seleciona as refeições. Também aparece no enunciado como usuário ou cliente. |
+| **CodigoConfirmacao** | Código enviado por SMS para validar o número de celular do assinante. |
+| **PlanoAssinatura** | Opção oferecida com quantidade de refeições, periodicidade de entrega e valor. |
+| **Assinatura** | Contratação de um plano pelo assinante, com situação como Aguardando Pagamento ou Ativa. |
+| **PreferenciaAlimentar** | Preferência ou restrição informada pelo assinante e considerada na apresentação dos pratos. |
+| **Cardapio** | Conjunto de opções de alimentação disponíveis para escolha. |
+| **Refeicao / Marmita** | Refeição que o assinante deseja receber conforme o plano contratado. |
+| **PratoPrincipal** | Prato escolhido entre as opções disponíveis no cardápio. |
+| **Acompanhamento** | Alimento selecionado para acompanhar o prato principal. |
+| **Sobremesa** | Opção de sobremesa selecionada para compor o pedido. |
+| **Pedido** | Conjunto de pratos, acompanhamentos e sobremesas escolhidos pelo assinante. |
+| **EnderecoEntrega** | Local informado pelo assinante para receber o pedido. |
+| **Entrega** | Entrega do pedido no endereço informado, com uma data prevista. |
+| **Pagamento** | Pagamento da assinatura, cuja autorização é solicitada à operadora. |
+| **CartaoCredito** | Meio de pagamento informado pelo assinante. |
+| **OperadoraCartao** | Entidade externa responsável por autorizar ou recusar o pagamento. |
+
+Esta lista corresponde ao levantamento inicial de candidatos, não ao modelo de classes definitivo. No refinamento, os conceitos podem ser agrupados ou desdobrados em outras classes. Por exemplo, Refeicao/Marmita pode ser representada pela composição do Pedido.
+
+Informações como número de celular, quantidade, periodicidade, valor, status e protocolo foram identificadas como atributos dos conceitos correspondentes, e não como classes separadas. O SMS foi considerado o meio de envio do código de confirmação.
