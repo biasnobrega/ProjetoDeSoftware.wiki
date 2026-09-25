@@ -76,10 +76,9 @@ Esses símbolos não representam navegabilidade entre as classes. Sua função �
 
 No modelo também são utilizadas agregação, composição e generalização de acordo com a relação existente entre as classes.
  
+
 <img width="2737" height="1710" alt="image" src="https://github.com/user-attachments/assets/ab72bde7-0515-4e81-815a-661ef20217f7" />
-[Clique aqui para abrir o diagrama em tamanho maior](
-<img width="2737" height="1710" alt="image" src="https://github.com/user-attachments/assets/7c32d03e-da90-4dcd-8f28-9a6add05c99d" />
-)
+
 
 ## 5. Principais associações
 
