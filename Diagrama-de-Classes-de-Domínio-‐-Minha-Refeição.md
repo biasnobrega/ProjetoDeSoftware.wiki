@@ -39,7 +39,7 @@ Inicialmente, foram identificados os substantivos presentes no cenário como can
 | Entrega, previsão e situação da entrega | Representadas pela classe **Entrega** e por seus atributos |
 | Preferência e escolha dos pratos | A PreferenciaAlimentar filtra os pratos antes da seleção |
 
-## 3. Classes identificadas
+## 3. Classes e enumerações identificadas
 
 | Classe | Descrição |
 |---|---|
@@ -62,41 +62,54 @@ Inicialmente, foram identificados os substantivos presentes no cenário como can
 | **Pagamento** | Registra o pagamento ou a tentativa de pagamento da assinatura. |
 | **CartaoCredito** | Representa o cartão utilizado no pagamento. |
 | **OperadoraCartao** | Representa a operadora responsável pela autorização. |
+| **StatusAssinatura** | Enumeração que representa os possíveis estados de uma assinatura: PENDENTE, ATIVA e CANCELADA. |
+| **StatusPedido** | Enumeração que representa os possíveis estados de um pedido: EM_MONTAGEM, APROVADO e CANCELADO. |
+| **StatusPagamento** | Enumeração que representa os possíveis estados de um pagamento: PENDENTE, AUTORIZADO e RECUSADO. |
 
 ## 4. Diagrama de classes do domínio
 
-O diagrama apresenta as classes identificadas, seus atributos e seus relacionamentos.
+O diagrama apresenta as classes identificadas, seus atributos, enumerações e relacionamentos, incluindo as multiplicidades definidas nas duas extremidades das associações.
 
-As associações direcionais utilizam pontas de seta abertas e sem preenchimento. As relações também possuem nomes, sentidos de leitura e multiplicidades nas duas extremidades.
+As associações simples são representadas por linhas contínuas, sem setas de navegabilidade. Para indicar apenas o sentido de leitura do nome de cada associação, foi adotada uma convenção textual junto ao verbo da relação: `(>)` indica leitura da esquerda para a direita, `(<)` indica leitura da direita para a esquerda e `(v)` indica leitura de cima para baixo.
+
+Esses símbolos não representam navegabilidade entre as classes. Sua função é somente indicar como o nome da associação deve ser lido. Por exemplo, `contrata(v)` deve ser interpretado como **Assinante contrata Assinatura**, enquanto `recebe(<)` indica que a associação deve ser lida no sentido de **Assinante recebe CodigoConfirmacao**.
+
+No modelo também são utilizadas agregação, composição e generalização de acordo com a relação existente entre as classes.
 
 
-<img width="1600" height="1423" alt="image" src="https://github.com/user-attachments/assets/9611ee7d-a2af-4830-b3c4-cd6f568f03e8" />
+<img width="2737" height="1710" alt="image" src="https://github.com/user-attachments/assets/cc43d52f-695f-4834-af84-941d3cd849b1" />
 
 
 ## 5. Principais associações
 
 As principais associações identificadas foram:
 
-- Assinante **contrata** Assinatura;
 - Assinante **recebe** CodigoConfirmacao;
-- Assinante **possui** EnderecoEntrega;
+- Assinante **contrata** Assinatura;
 - Assinante **registra** PreferenciaAlimentar;
 - Assinante **cadastra** CartaoCredito;
+- Assinante **possui** EnderecoEntrega;
 - Assinatura **utiliza** PlanoAssinatura;
 - Assinatura **gera** Pedido;
 - Assinatura **registra** Pagamento;
-- Cardapio **disponibiliza** ItemCardapio;
-- PratoPrincipal, Acompanhamento e Sobremesa são especializações de ItemCardapio;
-- PreferenciaAlimentar **filtra** PratoPrincipal antes da escolha;
-- Pedido **contém** os itens selecionados;
 - Pedido **gera** Entrega;
 - Entrega **ocorre em** EnderecoEntrega;
 - Pagamento **utiliza** CartaoCredito;
-- Pagamento **solicita autorização à** OperadoraCartao.
+- Pagamento **solicita autorização a** OperadoraCartao;
+- PreferenciaAlimentar **filtra** PratoPrincipal;
+- Cardapio **disponibiliza** ItemCardapio;
+- Pedido **contém** ItemPrato;
+- Pedido **contém** ItemAcompanhamento;
+- Pedido **contém** ItemSobremesa;
+- ItemPrato **referencia** PratoPrincipal;
+- ItemAcompanhamento **referencia** Acompanhamento;
+- ItemSobremesa **referencia** Sobremesa.
+
+PratoPrincipal, Acompanhamento e Sobremesa são especializações de ItemCardapio.
 
 ## 6. Multiplicidades
 
-As multiplicidades indicam quantos objetos de uma classe podem estar relacionados aos objetos de outra classe.
+As multiplicidades indicam quantas instâncias de uma classe podem estar relacionadas a uma instância da classe localizada na outra extremidade da associação.
 
 Foram utilizadas as seguintes representações:
 
@@ -105,16 +118,40 @@ Foram utilizadas as seguintes representações:
 - `0..*`: zero ou vários;
 - `1..*`: um ou vários.
 
-Por exemplo, um assinante pode possuir várias assinaturas, mas cada assinatura pertence a apenas um assinante. Um cardápio disponibiliza um ou vários itens. Um pedido pode ainda não possuir uma entrega, porém cada entrega existente pertence obrigatoriamente a um único pedido. Uma preferência alimentar pode filtrar vários pratos, e um prato pode estar relacionado a várias preferências.
+No modelo, um Assinante pode contratar zero ou várias Assinaturas, enquanto cada Assinatura está associada a exatamente um Assinante.
+
+Cada Assinatura utiliza exatamente um PlanoAssinatura, enquanto um mesmo PlanoAssinatura pode estar relacionado a várias Assinaturas.
+
+Uma Assinatura pode gerar vários Pedidos ao longo de sua existência, enquanto cada Pedido está associado a exatamente uma Assinatura.
+
+Um Pedido pode possuir zero ou uma Entrega (`0..1`), pois a entrega pode ainda não ter sido gerada. Cada Entrega existente está vinculada a exatamente um Pedido.
+
+Cada Entrega ocorre em exatamente um EnderecoEntrega, enquanto um mesmo endereço pode ser utilizado em várias entregas.
+
+Um Pedido contém um ou vários ItemPrato e pode conter zero ou vários ItemAcompanhamento e ItemSobremesa. Cada um desses itens pertence a exatamente um Pedido.
+
+Cada ItemPrato referencia exatamente um PratoPrincipal, cada ItemAcompanhamento referencia exatamente um Acompanhamento e cada ItemSobremesa referencia exatamente uma Sobremesa. Uma mesma opção do cardápio pode ser referenciada por vários itens de pedidos diferentes.
+
+Um Cardapio disponibiliza um ou vários ItemCardapio, enquanto um mesmo item pode aparecer em diferentes cardápios.
+
+A relação entre PreferenciaAlimentar e PratoPrincipal possui multiplicidade `0..*` nas duas extremidades, permitindo que uma preferência esteja relacionada a vários pratos e que um prato esteja relacionado a diferentes preferências.
 
 ## 7. Tipos de relacionamento
 
-O modelo utiliza os seguintes relacionamentos UML:
+O modelo utiliza associação simples, agregação, composição e generalização.
 
-- **Associação direcionada:** representada por uma linha contínua com uma ponta de seta aberta e sem preenchimento. Indica o sentido de leitura da relação, como em Assinatura **gera** Pedido e PreferenciaAlimentar **filtra** PratoPrincipal.
-- **Agregação:** representada por um losango vazio junto à classe que reúne os objetos. Foi utilizada entre Cardapio e ItemCardapio e entre Assinante e CartaoCredito, pois esses objetos podem existir de forma independente.
-- **Composição:** representada por um losango preenchido junto à classe que representa o todo. Foi utilizada entre Assinante e CodigoConfirmacao, entre Assinante e EnderecoEntrega, entre Pedido e seus itens e entre Pedido e Entrega. Nesses casos, os objetos representados como partes dependem do objeto principal dentro do sistema.
-- **Generalização:** representada por um triângulo vazio apontando para a classe mais geral. Indica que PratoPrincipal, Acompanhamento e Sobremesa são tipos de ItemCardapio.
-- **Classes associativas:** ItemPrato, ItemAcompanhamento e ItemSobremesa armazenam as quantidades das opções selecionadas no pedido.
+- **Associação simples:** é representada por uma linha contínua entre as classes, sem seta de navegabilidade. Foi utilizada nos relacionamentos em que existe uma relação entre as classes, mas não há dependência de ciclo de vida entre elas. Exemplos incluem Assinante e Assinatura, Assinatura e PlanoAssinatura, Pedido e Entrega, Entrega e EnderecoEntrega, Pagamento e CartaoCredito e Pagamento e OperadoraCartao.
 
-Os losangos preenchidos utilizados nas composições não são pontas de seta. O preenchimento é parte da notação UML e indica dependência de existência. As pontas das setas usadas nas associações direcionadas devem permanecer abertas e sem preenchimento.
+- **Sentido de leitura das associações:** para indicar como o nome de cada associação deve ser interpretado sem utilizar setas de navegabilidade, foram adotados os símbolos `(>)`, `(<)` e `(v)` junto ao verbo da associação. `(>)` indica leitura da esquerda para a direita, `(<)` indica leitura da direita para a esquerda e `(v)` indica leitura de cima para baixo. Esses símbolos funcionam apenas como indicação textual do sentido de leitura e não fazem parte das extremidades das associações.
+
+- **Agregação:** é representada por um losango vazio junto à classe que representa o todo. Foi utilizada entre Cardapio e ItemCardapio. O Cardapio reúne e disponibiliza itens, porém um ItemCardapio não depende da existência de um cardápio específico e pode ser disponibilizado em outros períodos.
+
+- **Composição:** é representada por um losango preenchido junto à classe que representa o todo. Foi utilizada entre Pedido e ItemPrato, ItemAcompanhamento e ItemSobremesa. Esses itens representam escolhas específicas realizadas dentro de um pedido e dependem desse pedido no contexto do domínio.
+
+- **Generalização:** é representada por um triângulo vazio apontando para a classe mais geral. PratoPrincipal, Acompanhamento e Sobremesa são especializações de ItemCardapio.
+
+- **Classes associativas:** ItemPrato, ItemAcompanhamento e ItemSobremesa representam os itens escolhidos em um Pedido e permitem armazenar uma informação própria da seleção: a quantidade.
+
+O relacionamento entre Pedido e Entrega é representado por uma associação simples, pois nem todo pedido possui uma entrega e não foi estabelecida uma dependência de ciclo de vida entre esses objetos.
+
+Da mesma forma, os relacionamentos de Assinante com CodigoConfirmacao, PreferenciaAlimentar, CartaoCredito e EnderecoEntrega são representados por associações simples, evitando o uso de agregação ou composição quando não existe uma relação clara de pertencimento ou dependência de existência.
