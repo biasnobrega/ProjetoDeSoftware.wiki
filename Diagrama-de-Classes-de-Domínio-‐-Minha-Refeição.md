@@ -75,13 +75,11 @@ As associações simples são representadas por linhas contínuas, sem setas de 
 Esses símbolos não representam navegabilidade entre as classes. Sua função é somente indicar como o nome da associação deve ser lido. Por exemplo, `contrata(v)` deve ser interpretado como **Assinante contrata Assinatura**, enquanto `recebe(<)` indica que a associação deve ser lida no sentido de **Assinante recebe CodigoConfirmacao**.
 
 No modelo também são utilizadas agregação, composição e generalização de acordo com a relação existente entre as classes.
-
-
-  <img src="
-<img width="2737" height="1710" alt="image" src="https://github.com/user-attachments/assets/8b5126af-1344-4230-9fa7-60065fc02324" />
-" alt="Diagrama de classes do domínio - Minha Refeição" width="1200" />
-</p>
-
+ 
+<img width="2737" height="1710" alt="image" src="https://github.com/user-attachments/assets/ab72bde7-0515-4e81-815a-661ef20217f7" />
+[Clique aqui para abrir o diagrama em tamanho maior](
+<img width="2737" height="1710" alt="image" src="https://github.com/user-attachments/assets/7c32d03e-da90-4dcd-8f28-9a6add05c99d" />
+)
 
 ## 5. Principais associações
 
