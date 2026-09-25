@@ -77,7 +77,11 @@ Esses símbolos não representam navegabilidade entre as classes. Sua função �
 No modelo também são utilizadas agregação, composição e generalização de acordo com a relação existente entre as classes.
 
 
-<img width="1916" height="1197" alt="image" src="https://github.com/user-attachments/assets/0ba6ac7b-90bd-4b8f-ae2b-4a489c8948a1" />
+<p align="center">
+  <img src="
+<img width="2737" height="1710" alt="image" src="https://github.com/user-attachments/assets/8b5126af-1344-4230-9fa7-60065fc02324" />
+" alt="Diagrama de classes do domínio - Minha Refeição" width="1200" />
+</p>
 
 
 ## 5. Principais associações
