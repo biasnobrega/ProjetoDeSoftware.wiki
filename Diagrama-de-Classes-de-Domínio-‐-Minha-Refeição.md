@@ -150,7 +150,7 @@ O modelo utiliza associação simples, agregação, composição e generalizaç�
 
 - **Generalização:** é representada por um triângulo vazio apontando para a classe mais geral. PratoPrincipal, Acompanhamento e Sobremesa são especializações de ItemCardapio.
 
-- **Classes associativas:** ItemPrato, ItemAcompanhamento e ItemSobremesa representam os itens escolhidos em um Pedido e permitem armazenar uma informação própria da seleção: a quantidade.
+- **Classes de itens do pedido:** ItemPrato, ItemAcompanhamento e ItemSobremesa representam as escolhas realizadas em um Pedido e permitem armazenar informações específicas de cada seleção, como a quantidade. Essas classes estão relacionadas aos respectivos itens do cardápio: PratoPrincipal, Acompanhamento e Sobremesa.
 
 O relacionamento entre Pedido e Entrega é representado por uma associação simples, pois nem todo pedido possui uma entrega e não foi estabelecida uma dependência de ciclo de vida entre esses objetos.
 
