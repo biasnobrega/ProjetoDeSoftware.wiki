@@ -871,7 +871,9 @@ classDiagram
     ItemCardapio <|-- Sobremesa
 ```
 
-**Versão em imagem (alta resolução), para leitura sem zoom:**
+**Versão em imagem (alta resolução), para leitura sem zoom:
+<img width="3984" height="3558" alt="DiagramaClassesProjeto" src="https://github.com/user-attachments/assets/04092018-eb8d-4d02-9bae-6433d298dced" />
+**
 
 <!-- Ao editar a Wiki, arraste o arquivo DiagramaClassesProjeto.png para esta linha. -->
 
