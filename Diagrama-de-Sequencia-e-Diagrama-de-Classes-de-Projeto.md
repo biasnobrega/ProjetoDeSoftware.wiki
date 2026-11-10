@@ -110,7 +110,9 @@ Estímulo do ator secundário **Operadora de Cartão de Crédito**: resposta a `
 
 > **Convenções:** seta cheia = mensagem síncrona com a assinatura do método; seta tracejada com «create» = criação de objeto, apontando para o retângulo do objeto criado, que aparece na altura da mensagem; demais setas tracejadas = retorno, desenhadas apenas quando o método devolve um valor; `alt`, `opt` e `loop` = fragmentos combinados da UML 2, com a condição de guarda (o Mermaid a exibe entre colchetes). As respostas apresentadas ao Assinante são mensagens da tela para ela mesma (`exibir...` e `solicitar...`), pois são operações da classe `TelaAssinatura`.
 
-![Diagrama de sequência – Assinar Plano de Refeições](imagens/DiagramaSequencia.png)
+
+<img width="5984" height="8174" alt="DiagramaSequencia" src="https://github.com/user-attachments/assets/b8da0f6e-3c5a-4582-a060-7f40d3f42415" />
+
 
 *Diagrama construído no Mermaid. Clique na imagem para abrir em tamanho original.*
 
@@ -120,7 +122,9 @@ Estímulo do ator secundário **Operadora de Cartão de Crédito**: resposta a `
 
 Classes, atributos, métodos e relacionamentos obtidos a partir do diagrama de sequência. Atributos que guardam referência para outro objeto não foram repetidos dentro das classes porque já aparecem como associações. Setas contínuas indicam associação navegável; setas tracejadas indicam dependência (o objeto só é recebido como parâmetro ou retorno, ou usado como variável local).
 
-![Diagrama de classes de projeto – Minha Refeição](imagens/DiagramaClassesProjeto.png)
+
+<img width="3984" height="3237" alt="DiagramaClassesProjeto" src="https://github.com/user-attachments/assets/ab01c2fc-fa1d-4a50-a2fc-0ec5053d18a8" />
+
 
 *Diagrama construído no Mermaid. Clique na imagem para abrir em tamanho original.*
 
